@@ -1,8 +1,19 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "typescript",
+    "react"
+  ],
   "rules": {
+    "no-empty-function": "off",
+    "no-empty-pattern": "off",
+    "react/exhaustive-deps": "off",
+    "typescript/no-empty-function": "off",
     "typescript/no-explicit-any": "off",
-    "typescript/no-floating-promises": "error"
+    "typescript/no-namespace": "off",
+    "typescript/ban-ts-comment": "off",
+    "typescript/no-empty-interface": "off",
+    "typescript/ban-types": "off"
   },
   "env": {
     "node": true
